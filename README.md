@@ -1,5 +1,7 @@
 # Case Studies
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 > Architecture decisions, quantifiable results, and lessons learned from building AI data pipelines and developer tools.
 
 These case studies document the engineering journey behind three production systems — each built from scratch, running entirely on-premise, with no cloud LLM dependencies.
@@ -23,9 +25,9 @@ Across all three projects, several engineering principles emerged:
 
 ## Related
 
-- [QuartzUnit](https://github.com/QuartzUnit) — 10 open-source Python packages extracted from these projects
+- [QuartzUnit](https://github.com/QuartzUnit) — 10 Python packages extracted from these projects
 - [ArkNill](https://github.com/ArkNill) — Author profile
 
 ## License
 
-Content in this repository is shared for portfolio and educational purposes.
+[MITNC-1.0](LICENSE) (MIT + No Claude) — shared for portfolio and educational purposes.
